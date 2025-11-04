@@ -1,0 +1,101 @@
+<html>
+    <head>
+        <title>Mobile Care | E-commerce Website Design</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+        <div class="header">
+            <div class="navbar">
+            <div class="logo">
+                <img src="./Images/logo01.jpg" width="150px">
+            </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html"></a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="addtocart.html">Add to cart</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                </nav>
+                <img src="./Images/cart.jpg" width="30px" height="30px">
+                <img src="./Images/menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+        
+        <div class="container">
+        <div class="contact-section">
+            <div class="contact-info">
+                <h2>Get in touch with us</h2>
+                
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div>
+                        <h3>Address</h3>
+                        <p>175,<br>Polgahawela, Ethungahakotuwa.<br> Sri Lanka</p>
+                    </div>
+                </div>
+                    
+                <div class="contact-item">
+                    <div>
+                        <h3>Let's Talk</h3>
+                        <p>075 393 6884</p>
+                    </div>
+                </div>
+                    
+                <div class="contact-item">
+                    <div>
+                        <h3>General Support</h3>
+                        <p>mobilecare@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+            
+            <div class="contact-form">
+                <h2>Send us a Message</h2>
+                
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName" class="required">TELL US YOUR NAME</label>
+                            <input type="text" id="firstName" class="form-control" placeholder="First name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName" class="required"></label>
+                            <input type="text" id="lastName" class="form-control" placeholder="Last name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="required">ENTER YOUR EMAIL</label>
+                        <input type="email" id="email" class="form-control" placeholder="Eg. example@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">ENTER PHONE NUMBER</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Eg. +94 75 393 6884">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="required">MESSAGE</label>
+                        <textarea id="message" class="form-control" placeholder="Write us a message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Mobile Care. All rights reserved.</p>
+        </div>
+    </footer>
+    </body>
+</html>

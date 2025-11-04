@@ -1,0 +1,157 @@
+<html>
+    <head>
+        <title>Mobile Care | E-commerce Website Design</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+        <div class="header">
+            <div class="navbar">
+            <div class="logo">
+                <img src="./Images/logo01.jpg" width="150px">
+            </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html"></a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="addtocart.html">Add to cart</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                </nav>
+                <img src="./Images/cart.jpg" width="30px" height="30px">
+                <img src="./Images/menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+        </div>
+
+    <section class="page-header">
+        <div class="cart">
+            <h1>Add to your Cart</h1>
+        </div>
+    </section>
+
+    <div class="container">
+        <a href="products.html" class="container">
+                <h3>Continue Shopping</h3>
+            </a>
+
+        <div class="cart-container">
+            <div class="cart-items">
+                <div class="cart-item">
+                    <div class="item-image">
+                        <img src="./Images/cart 01.jpg">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-name">Honour</h3>
+                        <div class="item-sku">SKU: 14169</div>
+                        <div class="stock-status">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="item-price">LKR 75 500.00</div>
+                        <div class="item-quantity">
+                            <div class="quantity-btn">-</div>
+                            <input type="text" class="quantity-input" value="0">
+                            <div class="quantity-btn">+</div>
+                        </div>
+                    </div>
+                    <div class="item-total">LKR 75 500.00</div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="item-image">
+                        <img src="./Images/cart 02.jpg">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-name">iPhone 17 Air</h3>
+                        <div class="item-sku">SKU: 191990</div>
+                        <div class="stock-status">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="item-price">LKR 1 700 800.00</div>
+                        <div class="item-quantity">
+                            <div class="quantity-btn">-</div>
+                            <input type="text" class="quantity-input" value="1">
+                            <div class="quantity-btn">+</div>
+                        </div>
+                    </div>
+                    <div class="item-total">LKR 1 700 800.00</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="final-payment">
+            <h3 class="summary-title">Order Summary</h3>
+            <div class="summary-row">
+                <span>Subtotal (2 items)</span>
+                <span>$104.85</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span>$5.99</span>
+            </div>
+            <div class="summary-row">
+                <span>Tax</span>
+                <span>$8.39</span>
+            </div>
+            <div class="summary-row summary-total">
+                <span>Total</span>
+                <span>$119.23</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+        
+
+        <div class="recommendations">
+            <h2 class="section-title">YOU MAY ALSO LIKE</h2>
+            <div class="products">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./Images/iPhone cover.jpg">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Phone Case</h3>
+                        <div class="product-price">$19.99</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./Images/fast wireless charger.jpg">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Fast Wireless Charger</h3>
+                        <div class="product-price">$29.99</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./Images/tempered glass.jpg">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tempered Glass Screen Protector</h3>
+                        <div class="product-price">$12.99</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./Images/airpods.jpg">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Earbuds</h3>
+                        <div class="product-price">$49.99</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </body>
+</html>
